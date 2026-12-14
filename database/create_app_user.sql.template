@@ -1,0 +1,4 @@
+-- Run as MySQL root AFTER schema.sql. Replace the password, then save a private copy (do NOT commit it).
+CREATE USER IF NOT EXISTS 'outpass_app'@'localhost' IDENTIFIED BY 'REPLACE_WITH_A_STRONG_PASSWORD';
+GRANT SELECT, INSERT, UPDATE, DELETE ON hostel_outpass_db.* TO 'outpass_app'@'localhost';
+FLUSH PRIVILEGES;

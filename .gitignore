@@ -1,0 +1,15 @@
+target/
+*.class
+*.log
+*.war
+.idea/
+*.iml
+.classpath
+.classpath
+.project
+.settings/
+.vscode/
+# Local configuration with real credentials must never be committed
+.env
+src/main/resources/outpass.properties
+*.log
