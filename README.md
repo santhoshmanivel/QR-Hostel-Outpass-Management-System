@@ -80,7 +80,7 @@ QR-Hostel-Outpass-Management-System/
 
 **Santhosh Manivel**
 
-B.E. Computer Science and Engineering (2023–2027)
+B.E. Computer Science and Engineering
 
 GitHub: https://github.com/santhoshmanivel
 
