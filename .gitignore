@@ -9,7 +9,6 @@ target/
 .project
 .settings/
 .vscode/
-# Local configuration with real credentials must never be committed
 .env
 src/main/resources/outpass.properties
 *.log
